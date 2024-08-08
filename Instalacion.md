@@ -1,6 +1,8 @@
 Paso 1
+
 se accede a la pagina de el ide y se descarga.
 Paso 2.
+
 Se ejecuta como administrador el archivo descargado.
 Paso 3.
 Se elige la version de eclipse a instalar que en mi caso fue: Eclipse ide for enterprise java and web.

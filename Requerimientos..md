@@ -1,10 +1,10 @@
 Servidores de aplicacion:
-Tomcat
+Tomcat.
 Servidores de aplicaciones web:
 Github
 Base de datos:
-MySql
+MySql.
 Paquetes adicionales:
 Aun no se ha considerado necesario algun paquete adicional.
 Version de java: 
-Java version 11
+Java version 11.

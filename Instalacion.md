@@ -1,6 +1,6 @@
 Paso 1
+Se accede a la pagina de el ide y se descarga.
 
-se accede a la pagina de el ide y se descarga.
 Paso 2.
 
 Se ejecuta como administrador el archivo descargado.
